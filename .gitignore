@@ -1,0 +1,2 @@
+# Ignora todas las carpetas 'build' en cualquier subdirectorio
+**/build/
